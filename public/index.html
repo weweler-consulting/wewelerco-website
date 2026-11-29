@@ -169,6 +169,30 @@ p,li,td,th,summary,figcaption,.size{text-wrap:pretty}
 .fig cite a{color:var(--muted)}
 .closing{margin-top:clamp(56px,7vw,96px);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:300;letter-spacing:-.025em;line-height:1.2;max-width:none}
 
+/* Vorher und nachher */
+.shift{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--ink)}
+.shift .hd,.shift li{display:grid;grid-template-columns:3.4rem minmax(0,5fr) minmax(0,6fr);gap:10px 48px}
+.shift .hd{padding:16px 0 14px;border-bottom:1px solid var(--hair)}
+.shift .hd span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.shift .hd span:last-child{color:var(--rose)}
+.shift ol{list-style:none;margin:0;padding:0}
+.shift li{padding:28px 0 30px;border-bottom:1px solid var(--hair);align-items:start}
+.shift li>*{min-width:0}
+.shift .n{font-size:.82rem;letter-spacing:.08em;color:var(--muted);padding-top:.35em;font-variant-numeric:tabular-nums}
+.shift .ist{font-size:clamp(1.1rem,1.6vw,1.3rem);font-weight:300;color:var(--muted);line-height:1.4}
+.shift .soll{font-size:clamp(1.1rem,1.6vw,1.3rem);color:var(--ink);line-height:1.4;position:relative}
+.shift .soll small{display:block;margin-top:8px;font-size:.98rem;color:var(--ink2);line-height:1.55}
+.shift .ml{display:none;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--muted);margin-bottom:4px}
+.shift .soll .ml{color:var(--rose)}
+.after{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;margin-top:clamp(56px,7vw,96px)}
+.after>*{min-width:0}
+.after h3{font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:300;letter-spacing:-.025em;line-height:1.15;margin-top:14px}
+.after p{margin-top:16px;color:var(--ink2)}
+.after .actions{margin-top:28px}
+.after .ag{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.after .ag>div{display:grid;gap:8px;align-content:start}
+.after .ag .tag{margin:0 0 2px}
+
 /* Aufgaben */
 .tasks{list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0;border-top:1px solid var(--ink)}
 .task{display:grid;grid-template-columns:3.4rem minmax(0,6fr) minmax(0,5fr);gap:14px 48px;padding:44px 0 46px;border-bottom:1px solid var(--hair);align-items:start}
@@ -241,6 +265,11 @@ footer a{color:var(--muted)}
 
 /* schmal */
 @media (max-width:900px){
+  .shift .hd{display:none}
+  .shift li{grid-template-columns:2.4rem minmax(0,1fr);padding:24px 0 26px}
+  .shift .soll{grid-column:2}
+  .shift .ml{display:block}
+  .after{grid-template-columns:minmax(0,1fr);gap:40px}
   .hero{grid-template-columns:minmax(0,1fr)}
   .hero .portrait{grid-column:1;grid-row:auto;margin-top:48px;max-width:360px}
   .top nav>a:not(.cta){display:none}
@@ -311,6 +340,7 @@ html.lock{overflow:hidden}
     <a class="mark" href="#">Justus Weweler <span>· Profitabler mit&nbsp;KI</span></a>
     <nav aria-label="Seitenbereiche">
       <a href="#problem">Lage</a>
+      <a href="#bauplan">Bauplan</a>
       <a href="#rolle">Vorgehen</a>
       <a href="#team">KI-Team</a>
       <a href="#formate">Zusammenarbeit</a>
@@ -329,7 +359,7 @@ html.lock{overflow:hidden}
       <p class="lead">Euer Team ist für&nbsp;eine&nbsp;Welt ohne KI gebaut. Ich&nbsp;baue eure Abläufe so um, dass jeder mehr schafft. Ihr&nbsp;wachst, ohne neu einzustellen, und Stellen, die&nbsp;ihr&nbsp;ohnehin nicht besetzt bekommt, übernimmt KI.</p>
       <div class="actions">
         <a class="btn" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Kostenloses Erstgespräch <span class="arr" aria-hidden="true">→</span></a>
-        <a class="link" href="#rolle">So läuft es&nbsp;ab</a>
+        <a class="link" href="#bauplan">Vorher und nachher</a>
       </div>
     </div>
     <div class="portrait">
@@ -429,6 +459,40 @@ html.lock{overflow:hidden}
       <div class="fig"><b><span class="cnt" data-to="47">47</span><small>statt</small><span class="cnt" data-to="10">10</span><small>%</small></b><p>So viele Beschäftigte nutzen KI, wenn der&nbsp;Arbeitgeber sie&nbsp;ermutigt, statt wenn er&nbsp;es&nbsp;nicht tut. Auch ohne Schulung und ohne bereitgestellte Tools.</p><cite><a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-Schatten-KI.pdf" target="_blank" rel="noopener">IW 2026, nach&nbsp;Bick et al.</a></cite></div>
     </div>
     <p class="closing">Das&nbsp;Problem ist kein Werkzeug. Es&nbsp;ist ein&nbsp;Team, das&nbsp;für&nbsp;eine&nbsp;Welt <em class="s">ohne KI</em> gebaut ist.</p>
+  </section>
+
+  <section class="sec rule" id="bauplan">
+    <p class="label" style="margin-bottom:28px">Vorher und nachher</p>
+    <h2>Aus&nbsp;Stückwerk wird ein <em class="s">KI-Team</em>.</h2>
+    <p style="margin-top:28px;font-size:1.2rem;font-weight:300;color:var(--ink2);line-height:1.55;max-width:44em">In&nbsp;zwei Wochen Bestandsaufnahme entsteht der&nbsp;Bauplan dafür: wer was macht, wo das&nbsp;Wissen liegt, wer freigibt und was gemessen wird. Das&nbsp;ändert sich.</p>
+    <div class="shift">
+      <div class="hd" aria-hidden="true"><span></span><span>Heute</span><span>Mit&nbsp;Bauplan</span></div>
+      <ol>
+        <li><span class="n">01</span><p class="ist"><span class="ml">Heute</span>Jeder nutzt ein&nbsp;bisschen KI, jeder ein&nbsp;anderes Tool.</p><p class="soll"><span class="ml">Mit&nbsp;Bauplan</span>Ein&nbsp;KI-Team mit&nbsp;Teamleitung und festen Rollen.<small>Jede Aufgabe hat genau eine&nbsp;Rolle. Gebaut mit&nbsp;den&nbsp;Tools, die&nbsp;ihr&nbsp;schon bezahlt.</small></p></li>
+        <li><span class="n">02</span><p class="ist"><span class="ml">Heute</span>Ob KI Zeit oder Geld spart, misst keiner.</p><p class="soll"><span class="ml">Mit&nbsp;Bauplan</span>Jeder Ablauf hat eine&nbsp;Zahl vorher und nachher.<small>Freitags zieht das&nbsp;Team Bilanz, jeden Monat gibt es&nbsp;einen&nbsp;kurzen Bericht an&nbsp;die&nbsp;Geschäftsführung.</small></p></li>
+        <li><span class="n">03</span><p class="ist"><span class="ml">Heute</span>Agenten kommen, und keiner weiß, wer sie&nbsp;prüft.</p><p class="soll"><span class="ml">Mit&nbsp;Bauplan</span>Eine&nbsp;Prüfrolle sieht jeden wichtigen Entwurf.<small>Die&nbsp;KI startet mit&nbsp;Entwürfen. Mehr Spielraum gibt es&nbsp;erst nach&nbsp;zehn Ergebnissen ohne Korrektur, und nur mit&nbsp;eurer Freigabe.</small></p></li>
+        <li><span class="n">04</span><p class="ist"><span class="ml">Heute</span>Keiner ist zuständig, also baut keiner um.</p><p class="soll"><span class="ml">Mit&nbsp;Bauplan</span>Ihr&nbsp;entscheidet, das&nbsp;Team bereitet vor.<small>Jeden Morgen höchstens fünf Entscheidungen. Das&nbsp;Team lernt jede Woche dazu, ihr&nbsp;gebt frei, was übernommen wird.</small></p></li>
+      </ol>
+    </div>
+    <div class="after">
+      <div>
+        <p class="label">Beispiel aus&nbsp;einem&nbsp;Bauplan</p>
+        <h3>Ein&nbsp;Team, das&nbsp;ihr&nbsp;führt. Nicht eines, das&nbsp;euch beschäftigt.</h3>
+        <p>Die&nbsp;Geschäftsführung entscheidet, eine&nbsp;Teamleitung verteilt die&nbsp;Arbeit, feste Rollen erledigen sie. Eine&nbsp;Prüfrolle schaut drauf, bevor ihr&nbsp;etwas seht.</p>
+        <div class="actions"><a class="btn" href="bauplan.html">Ganzen Bauplan ansehen <span class="arr" aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="dia" role="img" aria-label="Organigramm eines KI-Teams: Geschäftsführung, Teamleitung und neun Rollen in den Bereichen Wachstum, Leistung und Organisation">
+        <div class="nd hl"><b>Geschäftsführung</b><small>entscheidet und gibt frei</small></div>
+        <div class="cn"></div>
+        <div class="nd"><b>Teamleitung</b><small>verteilt Aufträge, bündelt Entscheidungen</small></div>
+        <div class="cn"></div>
+        <div class="ag">
+          <div><p class="tag">Wachstum</p><div class="nd sm"><b>Content</b></div><div class="nd sm"><b>Funnel</b></div><div class="nd sm"><b>Vertrieb</b></div></div>
+          <div><p class="tag">Leistung</p><div class="nd sm"><b>Betreuung</b></div><div class="nd sm"><b>Programme</b></div><div class="nd sm chk"><b>Prüfung</b></div></div>
+          <div><p class="tag">Organisation</p><div class="nd sm"><b>Tagesplanung</b></div><div class="nd sm"><b>Backoffice</b></div><div class="nd sm"><b>Eingang</b></div></div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="sec rule" id="rolle">

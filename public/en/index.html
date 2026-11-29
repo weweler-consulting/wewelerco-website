@@ -169,6 +169,30 @@ p,li,td,th,summary,figcaption,.size{text-wrap:pretty}
 .fig cite a{color:var(--muted)}
 .closing{margin-top:clamp(56px,7vw,96px);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:300;letter-spacing:-.025em;line-height:1.2;max-width:none}
 
+/* Vorher und nachher */
+.shift{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--ink)}
+.shift .hd,.shift li{display:grid;grid-template-columns:3.4rem minmax(0,5fr) minmax(0,6fr);gap:10px 48px}
+.shift .hd{padding:16px 0 14px;border-bottom:1px solid var(--hair)}
+.shift .hd span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.shift .hd span:last-child{color:var(--rose)}
+.shift ol{list-style:none;margin:0;padding:0}
+.shift li{padding:28px 0 30px;border-bottom:1px solid var(--hair);align-items:start}
+.shift li>*{min-width:0}
+.shift .n{font-size:.82rem;letter-spacing:.08em;color:var(--muted);padding-top:.35em;font-variant-numeric:tabular-nums}
+.shift .ist{font-size:clamp(1.1rem,1.6vw,1.3rem);font-weight:300;color:var(--muted);line-height:1.4}
+.shift .soll{font-size:clamp(1.1rem,1.6vw,1.3rem);color:var(--ink);line-height:1.4;position:relative}
+.shift .soll small{display:block;margin-top:8px;font-size:.98rem;color:var(--ink2);line-height:1.55}
+.shift .ml{display:none;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--muted);margin-bottom:4px}
+.shift .soll .ml{color:var(--rose)}
+.after{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;margin-top:clamp(56px,7vw,96px)}
+.after>*{min-width:0}
+.after h3{font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:300;letter-spacing:-.025em;line-height:1.15;margin-top:14px}
+.after p{margin-top:16px;color:var(--ink2)}
+.after .actions{margin-top:28px}
+.after .ag{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.after .ag>div{display:grid;gap:8px;align-content:start}
+.after .ag .tag{margin:0 0 2px}
+
 /* Aufgaben */
 .tasks{list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0;border-top:1px solid var(--ink)}
 .task{display:grid;grid-template-columns:3.4rem minmax(0,6fr) minmax(0,5fr);gap:14px 48px;padding:44px 0 46px;border-bottom:1px solid var(--hair);align-items:start}
@@ -241,6 +265,11 @@ footer a{color:var(--muted)}
 
 /* schmal */
 @media (max-width:900px){
+  .shift .hd{display:none}
+  .shift li{grid-template-columns:2.4rem minmax(0,1fr);padding:24px 0 26px}
+  .shift .soll{grid-column:2}
+  .shift .ml{display:block}
+  .after{grid-template-columns:minmax(0,1fr);gap:40px}
   .hero{grid-template-columns:minmax(0,1fr)}
   .hero .portrait{grid-column:1;grid-row:auto;margin-top:48px;max-width:360px}
   .top nav>a:not(.cta){display:none}
@@ -311,6 +340,7 @@ html.lock{overflow:hidden}
     <a class="mark" href="#">Justus Weweler <span>· More profitable with&nbsp;AI</span></a>
     <nav aria-label="Page sections">
       <a href="#problem">Situation</a>
+      <a href="#bauplan">Blueprint</a>
       <a href="#rolle">How it&nbsp;works</a>
       <a href="#team">AI team</a>
       <a href="#formate">Working together</a>
@@ -329,7 +359,7 @@ html.lock{overflow:hidden}
       <p class="lead">Your&nbsp;team was built for&nbsp;a&nbsp;world without AI. I rebuild your&nbsp;workflows so that everyone gets more done. You&nbsp;grow without new hires, and AI covers the&nbsp;roles you&nbsp;can’t fill anyway.</p>
       <div class="actions">
         <a class="btn" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Book a&nbsp;free call <span class="arr" aria-hidden="true">→</span></a>
-        <a class="link" href="#rolle">How it&nbsp;works</a>
+        <a class="link" href="#bauplan">Before and after</a>
       </div>
     </div>
     <div class="portrait">
@@ -429,6 +459,40 @@ html.lock{overflow:hidden}
       <div class="fig"><b><span class="cnt" data-to="47">47</span><small>vs</small><span class="cnt" data-to="10">10</span><small>%</small></b><p>That’s how many employees use AI when their employer encourages it, compared to&nbsp;when it&nbsp;doesn’t. Even without training or provided tools.</p><cite><a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-Schatten-KI.pdf" target="_blank" rel="noopener">IW 2026, based on&nbsp;Bick et al.</a></cite></div>
     </div>
     <p class="closing">The&nbsp;problem isn’t a&nbsp;tool. It’s a&nbsp;team built for&nbsp;a&nbsp;world <em class="s">without AI</em>.</p>
+  </section>
+
+  <section class="sec rule" id="bauplan">
+    <p class="label" style="margin-bottom:28px">Before and after</p>
+    <h2>From&nbsp;patchwork to&nbsp;an <em class="s">AI team</em>.</h2>
+    <p style="margin-top:28px;font-size:1.2rem;font-weight:300;color:var(--ink2);line-height:1.55;max-width:44em">A&nbsp;two-week assessment produces the&nbsp;blueprint for&nbsp;it: who does what, where the&nbsp;knowledge lives, who signs off and what gets measured. This is what changes.</p>
+    <div class="shift">
+      <div class="hd" aria-hidden="true"><span></span><span>Today</span><span>With&nbsp;a&nbsp;blueprint</span></div>
+      <ol>
+        <li><span class="n">01</span><p class="ist"><span class="ml">Today</span>Everyone uses a&nbsp;bit of&nbsp;AI, each a&nbsp;different tool.</p><p class="soll"><span class="ml">With&nbsp;a&nbsp;blueprint</span>An&nbsp;AI team with&nbsp;a&nbsp;team lead and fixed roles.<small>Every task has exactly one role. Built with&nbsp;the&nbsp;tools you&nbsp;already pay for.</small></p></li>
+        <li><span class="n">02</span><p class="ist"><span class="ml">Today</span>Nobody measures whether AI saves time or money.</p><p class="soll"><span class="ml">With&nbsp;a&nbsp;blueprint</span>Every workflow has a&nbsp;number before and after.<small>On&nbsp;Fridays the&nbsp;team takes stock, and every month management gets a&nbsp;short report.</small></p></li>
+        <li><span class="n">03</span><p class="ist"><span class="ml">Today</span>Agents are coming, and nobody knows who checks them.</p><p class="soll"><span class="ml">With&nbsp;a&nbsp;blueprint</span>A&nbsp;review role sees every important draft.<small>AI starts with&nbsp;drafts. It&nbsp;only gets more room after ten results without correction, and only with&nbsp;your&nbsp;sign-off.</small></p></li>
+        <li><span class="n">04</span><p class="ist"><span class="ml">Today</span>Nobody is in&nbsp;charge, so nobody rebuilds.</p><p class="soll"><span class="ml">With&nbsp;a&nbsp;blueprint</span>You&nbsp;decide, the&nbsp;team prepares.<small>At&nbsp;most five decisions each morning. The&nbsp;team learns every week, and you&nbsp;approve what gets adopted.</small></p></li>
+      </ol>
+    </div>
+    <div class="after">
+      <div>
+        <p class="label">Example from&nbsp;a&nbsp;blueprint</p>
+        <h3>A&nbsp;team you&nbsp;lead. Not one that keeps you&nbsp;busy.</h3>
+        <p>Management decides, a&nbsp;team lead routes the&nbsp;work, fixed roles get it&nbsp;done. A&nbsp;review role checks before you&nbsp;see anything.</p>
+        <div class="actions"><a class="btn" href="blueprint.html">See the&nbsp;full blueprint <span class="arr" aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="dia" role="img" aria-label="Org chart of an AI team: management, team lead and nine roles in growth, delivery and operations">
+        <div class="nd hl"><b>Management</b><small>decides and signs off</small></div>
+        <div class="cn"></div>
+        <div class="nd"><b>Team lead</b><small>routes assignments, bundles decisions</small></div>
+        <div class="cn"></div>
+        <div class="ag">
+          <div><p class="tag">Growth</p><div class="nd sm"><b>Content</b></div><div class="nd sm"><b>Funnel</b></div><div class="nd sm"><b>Sales</b></div></div>
+          <div><p class="tag">Delivery</p><div class="nd sm"><b>Client care</b></div><div class="nd sm"><b>Programmes</b></div><div class="nd sm chk"><b>Review</b></div></div>
+          <div><p class="tag">Operations</p><div class="nd sm"><b>Day planning</b></div><div class="nd sm"><b>Back office</b></div><div class="nd sm"><b>Intake</b></div></div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="sec rule" id="rolle">
