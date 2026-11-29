@@ -110,6 +110,9 @@ td:first-child{color:var(--ink);font-weight:500}
 .flow .nd{padding:12px 8px}
 .flow .nd b{font-size:.95rem}
 .flow .nd small{font-size:.78rem}
+.flow.f5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.sub{margin-top:clamp(36px,5vw,56px);margin-bottom:14px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.sub+.trio{margin-top:0}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(28px,4vw,44px);border-top:1px solid var(--ink)}
 .trio div{padding:22px 24px 4px 0;min-width:0}
 .trio div+div{padding-left:24px;border-left:1px solid var(--hair)}
@@ -136,7 +139,7 @@ footer a{color:var(--muted)}
   .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
   .kit div:nth-child(4n+1){padding-left:20px;border-left:1px solid var(--hair)}
   .kit div:nth-child(2n+1){padding-left:0;border-left:0}
-  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flow,.flow.f5{grid-template-columns:repeat(3,minmax(0,1fr))}
   .trio{grid-template-columns:minmax(0,1fr)}
   .trio div,.trio div+div{padding:20px 0 6px;border-left:0}
   .trio div+div{border-top:1px solid var(--hair)}
@@ -145,7 +148,7 @@ footer a{color:var(--muted)}
 @media (max-width:640px){
   .grp{grid-template-columns:minmax(0,1fr)}
   .row2{grid-template-columns:minmax(0,1fr)}
-  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow,.flow.f5{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 </style>
 </head>
@@ -179,7 +182,7 @@ footer a{color:var(--muted)}
           <div class="chips"><span>CRM</span><span>Zahlungen</span><span>Kalender</span><span>E-Mail</span><span>Dateiablage</span><span>Webanalyse</span><span>Kursplattform</span><span>Gesprächsarchiv</span><span>Website</span></div>
         </div>
         <div class="dn" aria-hidden="true">↓</div>
-        <div class="nd ghost"><b>Routinen</b><small>Wiederkehrende Arbeit auf Zuruf, nach Zeitplan oder bei einem Ereignis</small></div>
+        <div class="nd ghost"><b>Routinen und Lernschleife</b><small>Wiederkehrende Arbeit auf Zuruf, nach Zeitplan oder bei einem Ereignis. Jede Woche eine Runde, in der das Team aus Feedback lernt.</small></div>
         <p class="note">Die Rollen sind spezialisierte KI-Arbeitsplätze, keine selbstständig laufenden Agenten. Was ohne Zuruf laufen soll, wird vorher getestet und freigegeben.</p>
       </div>
     </section>
@@ -265,17 +268,42 @@ footer a{color:var(--muted)}
           <tbody>
             <tr><td>Morgens, auf Zuruf</td><td>Tagesplanung</td><td>Prioritäten und offene Zusagen des Tages</td></tr>
             <tr><td>Täglich, 8 Uhr</td><td>Content</td><td>Story des Tages als Entwurf</td></tr>
+            <tr><td>Montags, morgens</td><td>Tagesplanung</td><td>Wochenplanung</td></tr>
             <tr><td>Montags, 8 Uhr</td><td>Content</td><td>Inhalte für die Woche als Entwurf</td></tr>
             <tr><td>Täglich, abends</td><td>Eingang, Teamleitung</td><td>neue Erkenntnisse aus Gesprächen ins Gedächtnis</td></tr>
             <tr><td>Während Launches</td><td>Funnel</td><td>Launch- und Funnel-Check</td></tr>
-            <tr><td>Wöchentlich</td><td>Teamleitung</td><td>Methoden und Quellen pflegen</td></tr>
+            <tr><td>Freitags, nachmittags</td><td>Tagesplanung</td><td>Wochenbilanz</td></tr>
+            <tr><td>Freitags, danach</td><td>Teamleitung</td><td>Verbesserungen vorschlagen (Lernschleife)</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
+    <section class="blk" id="lernschleife" aria-labelledby="b10">
+      <div class="bh"><span class="n">07</span><h2 id="b10">Die Lernschleife</h2><p>Das Team wird jede Woche besser, aber nur mit eurer Freigabe. Korrekturen und Rückfragen werden gesammelt, geprüft und als konkrete Verbesserung vorgeschlagen.</p></div>
+      <div class="body">
+        <div class="flow f5">
+          <div class="nd"><b>Montag</b><small>Wochenplanung</small></div>
+          <div class="nd"><b>Woche</b><small>Arbeit, Korrekturen, Rückfragen</small></div>
+          <div class="nd"><b>Freitag</b><small>Wochenbilanz</small></div>
+          <div class="nd chk"><b>Danach</b><small>Teamleitung schlägt Verbesserungen vor</small></div>
+          <div class="nd hl"><b>Freigabe</b><small>Geschäftsführung, vor der nächsten Nutzung</small></div>
+        </div>
+        <p class="sub">Drei Arten von Wissen</p>
+        <div class="trio">
+          <div><h3>Wie arbeiten wir?</h3><p>Methoden, Prüfschritte, Qualitätsmaßstab.</p></div>
+          <div><h3>Was wissen wir?</h3><p>Angebote, Zielgruppe, Entscheidungen, Lehren.</p></div>
+          <div><h3>Wo stehen die aktuellen Fakten?</h3><p>Welches System führend ist, wer zugreifen darf, wie aktuell es ist.</p></div>
+        </div>
+        <ul class="rules" style="margin-top:clamp(28px,4vw,44px)">
+          <li><h3>Ein Muster braucht drei Belege.</h3><p>Eine einzelne Korrektur ändert noch keine Methode. Erst wenn dieselbe Ursache dreimal belegt ist, wird eine Änderung vorgeschlagen. Kritisches wird sofort gemeldet.</p></li>
+          <li><h3>Höchstens drei Änderungen pro Woche.</h3><p>Jede mit vorher und nachher, Quelle und erwarteter Wirkung. Gibt es kein Muster, lautet der Bericht: keine Änderung.</p></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="blk" aria-labelledby="b7">
-      <div class="bh"><span class="n">07</span><h2 id="b7">Freigaben</h2><p>Die Geschäftsführung behält die Entscheidung. Auftrag, Entwurf, Prüfung, Freigabe und Ausführung sind getrennte Schritte.</p></div>
+      <div class="bh"><span class="n">08</span><h2 id="b7">Freigaben</h2><p>Die Geschäftsführung behält die Entscheidung. Auftrag, Entwurf, Prüfung, Freigabe und Ausführung sind getrennte Schritte.</p></div>
       <div class="body">
         <div class="flow">
           <div class="nd"><b>1 · Auftrag</b><small>Geschäftsführung oder Teamleitung</small></div>
@@ -294,24 +322,24 @@ footer a{color:var(--muted)}
     </section>
 
     <section class="blk" aria-labelledby="b8">
-      <div class="bh"><span class="n">08</span><h2 id="b8">Messen</h2><p>Jeder Ablauf bekommt eine Zahl vorher und nachher. Die Zahlen vorher erheben wir in der Bestandsaufnahme.</p></div>
+      <div class="bh"><span class="n">09</span><h2 id="b8">Messen</h2><p>Jeder Ablauf bekommt eine Zahl vorher und nachher. Die Zahlen vorher erheben wir in der Bestandsaufnahme.</p></div>
       <div class="body kit">
-        <div><h3>Zeitaufwand</h3><p>Stunden pro Woche je Ablauf</p></div>
-        <div><h3>Korrekturen</h3><p>Wie oft ein Mensch nacharbeiten muss</p></div>
-        <div><h3>Qualität</h3><p>Ergebnis gegen den Prüfmaßstab</p></div>
+        <div><h3>Zeit der Geschäftsführung</h3><p>Stunden pro Woche, gemessen statt geschätzt</p></div>
+        <div><h3>Wiederholte Korrekturen</h3><p>Wie oft dieselbe Korrektur wiederkommt</p></div>
+        <div><h3>Ohne Korrektur</h3><p>Anteil der Ergebnisse, die direkt freigegeben werden</p></div>
         <div><h3>Wirkung</h3><p>Umsatz, Anfragen oder Kosten, je nach Ablauf</p></div>
       </div>
     </section>
 
     <section class="blk" aria-labelledby="b9">
-      <div class="bh"><span class="n">09</span><h2 id="b9">Was bei euch anders ist</h2><p>Der Aufbau bleibt gleich. Rollen, Datenquellen und Methoden richten sich nach eurem Geschäft.</p></div>
+      <div class="bh"><span class="n">10</span><h2 id="b9">Was bei euch anders ist</h2><p>Der Aufbau bleibt gleich. Rollen, Datenquellen und Methoden richten sich nach eurem Geschäft.</p></div>
       <div class="body split">
         <ul class="rules">
-          <li><h3>Bleibt gleich</h3><p>Arbeitsplatz, Teamleitung und feste Rollen, ein Gedächtnis, eine Quelle je Fakt, Routinen, Freigaben, Messung.</p></li>
+          <li><h3>Bleibt gleich</h3><p>Arbeitsplatz, Teamleitung und feste Rollen, ein Gedächtnis, eine Quelle je Fakt, Routinen, Lernschleife, Freigaben, Messung.</p></li>
         </ul>
         <ul class="rules">
           <li><h3>Wird für euch gebaut</h3><p>Welche Rollen ihr braucht, welche Software ihr anbindet, wie euer Vertrieb und eure Leistung laufen, welche Zahlen zählen und welche Regeln für eure Branche gelten.</p></li>
-          <li><h3>Klein anfangen</h3><p>Teamleitung, Assistenz und zwei Fachrollen, zwei bis drei angebundene Systeme, zwei Routinen mit klarem Nutzen. Erst messen, dann erweitern.</p></li>
+          <li><h3>Klein anfangen</h3><p>Teamleitung, Assistenz und zwei Fachrollen, zwei bis drei angebundene Systeme, zwei Routinen mit klarem Nutzen und eine kurze Lernrunde pro Woche. Erst messen, dann erweitern.</p></li>
         </ul>
       </div>
     </section>

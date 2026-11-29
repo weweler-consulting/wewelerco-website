@@ -110,6 +110,9 @@ td:first-child{color:var(--ink);font-weight:500}
 .flow .nd{padding:12px 8px}
 .flow .nd b{font-size:.95rem}
 .flow .nd small{font-size:.78rem}
+.flow.f5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.sub{margin-top:clamp(36px,5vw,56px);margin-bottom:14px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.sub+.trio{margin-top:0}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(28px,4vw,44px);border-top:1px solid var(--ink)}
 .trio div{padding:22px 24px 4px 0;min-width:0}
 .trio div+div{padding-left:24px;border-left:1px solid var(--hair)}
@@ -136,7 +139,7 @@ footer a{color:var(--muted)}
   .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
   .kit div:nth-child(4n+1){padding-left:20px;border-left:1px solid var(--hair)}
   .kit div:nth-child(2n+1){padding-left:0;border-left:0}
-  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flow,.flow.f5{grid-template-columns:repeat(3,minmax(0,1fr))}
   .trio{grid-template-columns:minmax(0,1fr)}
   .trio div,.trio div+div{padding:20px 0 6px;border-left:0}
   .trio div+div{border-top:1px solid var(--hair)}
@@ -145,7 +148,7 @@ footer a{color:var(--muted)}
 @media (max-width:640px){
   .grp{grid-template-columns:minmax(0,1fr)}
   .row2{grid-template-columns:minmax(0,1fr)}
-  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow,.flow.f5{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 </style>
 </head>
@@ -179,7 +182,7 @@ footer a{color:var(--muted)}
           <div class="chips"><span>CRM</span><span>Payments</span><span>Calendar</span><span>Email</span><span>File storage</span><span>Web analytics</span><span>Course platform</span><span>Call archive</span><span>Website</span></div>
         </div>
         <div class="dn" aria-hidden="true">↓</div>
-        <div class="nd ghost"><b>Routines</b><small>Recurring work on request, on a schedule or triggered by an event</small></div>
+        <div class="nd ghost"><b>Routines and learning loop</b><small>Recurring work on request, on a schedule or triggered by an event. Once a week, a round in which the team learns from feedback.</small></div>
         <p class="note">The roles are specialised AI workspaces, not agents running on their own. Anything meant to run without a request is tested and signed off first.</p>
       </div>
     </section>
@@ -265,17 +268,42 @@ footer a{color:var(--muted)}
           <tbody>
             <tr><td>Mornings, on request</td><td>Day planning</td><td>Priorities and open commitments for the day</td></tr>
             <tr><td>Daily, 8 am</td><td>Content</td><td>Story of the day as a draft</td></tr>
+            <tr><td>Mondays, morning</td><td>Day planning</td><td>Weekly planning</td></tr>
             <tr><td>Mondays, 8 am</td><td>Content</td><td>Content for the week as drafts</td></tr>
             <tr><td>Daily, evenings</td><td>Intake, team lead</td><td>New insights from calls into the memory</td></tr>
             <tr><td>During launches</td><td>Funnel</td><td>Launch and funnel check</td></tr>
-            <tr><td>Weekly</td><td>Team lead</td><td>Maintain methods and sources</td></tr>
+            <tr><td>Fridays, afternoon</td><td>Day planning</td><td>Weekly review</td></tr>
+            <tr><td>Fridays, after that</td><td>Team lead</td><td>Propose improvements (learning loop)</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
+    <section class="blk" id="lernschleife" aria-labelledby="b10">
+      <div class="bh"><span class="n">07</span><h2 id="b10">The learning loop</h2><p>The team gets better every week, but only with your approval. Corrections and follow-up questions are collected, reviewed and proposed as concrete improvements.</p></div>
+      <div class="body">
+        <div class="flow f5">
+          <div class="nd"><b>Monday</b><small>Weekly planning</small></div>
+          <div class="nd"><b>The week</b><small>Work, corrections, questions</small></div>
+          <div class="nd"><b>Friday</b><small>Weekly review</small></div>
+          <div class="nd chk"><b>Then</b><small>Team lead proposes improvements</small></div>
+          <div class="nd hl"><b>Approval</b><small>Management, before next use</small></div>
+        </div>
+        <p class="sub">Three kinds of knowledge</p>
+        <div class="trio">
+          <div><h3>How do we work?</h3><p>Methods, review steps, quality standard.</p></div>
+          <div><h3>What do we know?</h3><p>Offers, target group, decisions, lessons.</p></div>
+          <div><h3>Where are the current facts?</h3><p>Which system leads, who may access it, how current it is.</p></div>
+        </div>
+        <ul class="rules" style="margin-top:clamp(28px,4vw,44px)">
+          <li><h3>A pattern needs three pieces of evidence.</h3><p>A single correction doesn’t change a method. Only when the same cause is documented three times is a change proposed. Critical issues are reported immediately.</p></li>
+          <li><h3>At most three changes per week.</h3><p>Each with before and after, source and expected effect. If there is no pattern, the report says: no change.</p></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="blk" aria-labelledby="b7">
-      <div class="bh"><span class="n">07</span><h2 id="b7">Approvals</h2><p>Management keeps the decision. Assignment, draft, review, approval and execution are separate steps.</p></div>
+      <div class="bh"><span class="n">08</span><h2 id="b7">Approvals</h2><p>Management keeps the decision. Assignment, draft, review, approval and execution are separate steps.</p></div>
       <div class="body">
         <div class="flow">
           <div class="nd"><b>1 · Assignment</b><small>Management or team lead</small></div>
@@ -294,24 +322,24 @@ footer a{color:var(--muted)}
     </section>
 
     <section class="blk" aria-labelledby="b8">
-      <div class="bh"><span class="n">08</span><h2 id="b8">Measure</h2><p>Every workflow gets a number before and after. We take the before numbers during the assessment.</p></div>
+      <div class="bh"><span class="n">09</span><h2 id="b8">Measure</h2><p>Every workflow gets a number before and after. We take the before numbers during the assessment.</p></div>
       <div class="body kit">
-        <div><h3>Time spent</h3><p>Hours per week per workflow</p></div>
-        <div><h3>Corrections</h3><p>How often a person has to rework</p></div>
-        <div><h3>Quality</h3><p>Result against the review standard</p></div>
+        <div><h3>Management’s time</h3><p>Hours per week, measured rather than estimated</p></div>
+        <div><h3>Repeat corrections</h3><p>How often the same correction comes back</p></div>
+        <div><h3>No correction needed</h3><p>Share of results approved as they are</p></div>
         <div><h3>Impact</h3><p>Revenue, enquiries or costs, depending on the workflow</p></div>
       </div>
     </section>
 
     <section class="blk" aria-labelledby="b9">
-      <div class="bh"><span class="n">09</span><h2 id="b9">What’s different for you</h2><p>The structure stays the same. Roles, data sources and methods follow your business.</p></div>
+      <div class="bh"><span class="n">10</span><h2 id="b9">What’s different for you</h2><p>The structure stays the same. Roles, data sources and methods follow your business.</p></div>
       <div class="body split">
         <ul class="rules">
-          <li><h3>Stays the same</h3><p>Workspace, team lead and fixed roles, one memory, one source per fact, routines, approvals, measurement.</p></li>
+          <li><h3>Stays the same</h3><p>Workspace, team lead and fixed roles, one memory, one source per fact, routines, learning loop, approvals, measurement.</p></li>
         </ul>
         <ul class="rules">
           <li><h3>Built for you</h3><p>Which roles you need, which software you connect, how your sales and delivery run, which numbers count and which rules apply in your industry.</p></li>
-          <li><h3>Start small</h3><p>Team lead, assistant and two specialist roles, two to three connected systems, two routines with a clear benefit. Measure first, then expand.</p></li>
+          <li><h3>Start small</h3><p>Team lead, assistant and two specialist roles, two to three connected systems, two routines with a clear benefit and a short learning round each week. Measure first, then expand.</p></li>
         </ul>
       </div>
     </section>
