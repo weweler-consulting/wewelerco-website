@@ -39,6 +39,7 @@ h1,h2,h3{margin:0;font-weight:300;text-wrap:balance}
 h2{font-size:clamp(2.2rem,5.2vw,4.4rem);line-height:1.02;letter-spacing:-.035em;max-width:18ch}
 h3{font-weight:500;font-size:1.15rem;letter-spacing:-.01em;line-height:1.3}
 p{margin:0;max-width:60ch}
+p,li,td,th,summary,figcaption,.size{text-wrap:pretty}
 .sec{padding-block:clamp(80px,12vw,160px)}
 .rule{border-top:1px solid var(--hair)}
 
@@ -227,7 +228,7 @@ details p{margin-top:12px;color:var(--ink2)}
 
 /* Schluss */
 .final{padding-block:clamp(96px,14vw,180px);border-top:1px solid var(--hair)}
-.final h2{font-size:clamp(2.6rem,7vw,6rem);max-width:14ch}
+.final h2{font-size:clamp(2.6rem,7vw,6rem);max-width:none}
 .final p{margin-top:28px;font-size:1.2rem;color:var(--ink2);font-weight:300}
 .mail{margin-top:18px;color:var(--muted);font-size:.95rem}
 .refer{margin-top:clamp(64px,8vw,104px);padding-top:28px;border-top:1px solid var(--hair);display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 24px}
@@ -307,13 +308,13 @@ html.lock{overflow:hidden}
 <body>
 <header class="topbar" id="topbar">
   <div class="wrap top">
-    <a class="mark" href="#">Justus Weweler <span>· More profitable with AI</span></a>
+    <a class="mark" href="#">Justus Weweler <span>· More profitable with&nbsp;AI</span></a>
     <nav aria-label="Page sections">
       <a href="#problem">Situation</a>
-      <a href="#rolle">How it works</a>
+      <a href="#rolle">How it&nbsp;works</a>
       <a href="#team">AI team</a>
       <a href="#formate">Working together</a>
-      <a class="cta" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Book a call</a>
+      <a class="cta" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Book a&nbsp;call</a>
       <span class="lang"><a href="../" hreflang="de" lang="de" aria-label="Deutsch">DE</a>/<span aria-current="true">EN</span></span>
     </nav>
   </div>
@@ -324,11 +325,11 @@ html.lock{overflow:hidden}
   <section class="hero" aria-labelledby="h1">
     <div>
       <p class="label"><span class="pill">AI-First</span></p>
-      <h1 id="h1"><span class="l">More profit.</span><span class="l"><em class="s">With the team</em></span><span class="l"><em class="s">you already have.</em></span></h1>
-      <p class="lead">Your team was built for a world without AI. I rebuild your workflows so that everyone gets more done. You grow without new hires, and AI covers the roles you can’t fill anyway.</p>
+      <h1 id="h1"><span class="l">More profit.</span><span class="l"><em class="s">With&nbsp;the&nbsp;team</em></span><span class="l"><em class="s">you&nbsp;already have.</em></span></h1>
+      <p class="lead">Your&nbsp;team was built for&nbsp;a&nbsp;world without AI. I rebuild your&nbsp;workflows so that everyone gets more done. You&nbsp;grow without new hires, and AI covers the&nbsp;roles you&nbsp;can’t fill anyway.</p>
       <div class="actions">
-        <a class="btn" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Book a free call <span class="arr" aria-hidden="true">→</span></a>
-        <a class="link" href="#rolle">How it works</a>
+        <a class="btn" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Book a&nbsp;free call <span class="arr" aria-hidden="true">→</span></a>
+        <a class="link" href="#rolle">How it&nbsp;works</a>
       </div>
     </div>
     <div class="portrait">
@@ -348,10 +349,10 @@ html.lock{overflow:hidden}
       <div>
         <p class="label" style="margin-bottom:28px">Sound familiar?</p>
         <ol class="steps">
-          <li data-i="0"><span class="n">01</span><h3>The team has grown. Profit hasn’t.</h3><p>More people, more coordination, more cost. Everyone uses a bit of AI, but the work is still the same as before.</p></li>
-          <li data-i="1"><span class="n">02</span><h3>Nobody knows what it delivers.</h3><p>Nobody measures whether AI saves time or money. Your people end up with more work rather than less, because everything has to be double-checked.</p></li>
-          <li data-i="2"><span class="n">03</span><h3>And next come agents.</h3><p>AI that completes tasks on its own. If you don’t rebuild now, you’ll soon pay twice: for the people and for the tools.</p></li>
-          <li data-i="3"><span class="n">04</span><h3>And nobody rebuilds.</h3><p>This isn’t a tool problem. What’s missing is someone who reshapes workflows and team.</p></li>
+          <li data-i="0"><span class="n">01</span><h3>The&nbsp;team has grown. Profit hasn’t.</h3><p>More people, more coordination, more cost. Everyone uses a&nbsp;bit of&nbsp;AI, but the&nbsp;work is still the&nbsp;same as before.</p></li>
+          <li data-i="1"><span class="n">02</span><h3>Nobody knows what it&nbsp;delivers.</h3><p>Nobody measures whether AI saves time or money. Your&nbsp;people end up with&nbsp;more work rather than less, because everything has to&nbsp;be double-checked.</p></li>
+          <li data-i="2"><span class="n">03</span><h3>And next come agents.</h3><p>AI that completes tasks on&nbsp;its own. If you&nbsp;don’t rebuild now, you’ll soon pay twice: for&nbsp;the&nbsp;people and for&nbsp;the&nbsp;tools.</p></li>
+          <li data-i="3"><span class="n">04</span><h3>And nobody rebuilds.</h3><p>This isn’t a&nbsp;tool problem. What’s missing is someone who reshapes workflows and team.</p></li>
         </ol>
       </div>
       <div class="vizbox">
@@ -360,10 +361,13 @@ html.lock{overflow:hidden}
           <g class="g dim" data-s="0">
             <g stroke="var(--hair)" stroke-width="1"><line x1="96" y1="96" x2="138" y2="70"/><line x1="250" y1="70" x2="292" y2="44"/><line x1="430" y1="98" x2="472" y2="130"/><line x1="78" y1="250" x2="40" y2="286"/><line x1="520" y1="246" x2="560" y2="210"/><line x1="120" y1="400" x2="160" y2="436"/><line x1="300" y1="430" x2="258" y2="468"/><line x1="470" y1="400" x2="512" y2="440"/></g>
             <g fill="var(--paper)" stroke="var(--ink)" stroke-width="1.4">
-              <circle cx="96" cy="96" r="13"/><circle cx="250" cy="70" r="13"/><circle cx="430" cy="98" r="13"/><circle cx="78" cy="250" r="13"/><circle cx="520" cy="246" r="13"/><circle cx="120" cy="400" r="13"/><circle cx="300" cy="430" r="13"/><circle cx="470" cy="400" r="13"/>
+              <circle cx="96" cy="90" r="6.5"/><path d="M85 109 a11 11 0 0 1 22 0z"/><circle cx="250" cy="64" r="6.5"/><path d="M239 83 a11 11 0 0 1 22 0z"/><circle cx="430" cy="92" r="6.5"/><path d="M419 111 a11 11 0 0 1 22 0z"/><circle cx="78" cy="244" r="6.5"/><path d="M67 263 a11 11 0 0 1 22 0z"/><circle cx="520" cy="240" r="6.5"/><path d="M509 259 a11 11 0 0 1 22 0z"/><circle cx="120" cy="394" r="6.5"/><path d="M109 413 a11 11 0 0 1 22 0z"/><circle cx="300" cy="424" r="6.5"/><path d="M289 443 a11 11 0 0 1 22 0z"/><circle cx="470" cy="394" r="6.5"/><path d="M459 413 a11 11 0 0 1 22 0z"/>
             </g>
-            <g fill="var(--rose-tint)" stroke="var(--rose-line)" stroke-width="1.2">
-              <rect x="132" y="62" width="14" height="14" rx="2"/><path d="M292 34 l9 16 h-18z"/><circle cx="476" cy="134" r="7"/><rect x="32" y="282" width="14" height="14" rx="7"/><path d="M560 202 l8 8 -8 8 -8 -8z"/><rect x="154" y="430" width="14" height="14" rx="2"/><path d="M258 458 l9 16 h-18z"/><circle cx="516" cy="444" r="7"/>
+            <g fill="var(--rose-tint)" stroke="var(--rose-line)" stroke-width="1">
+              <rect x="100" y="57" width="78" height="24" rx="12"/><rect x="253" y="30" width="78" height="24" rx="12"/><rect x="437" y="122" width="78" height="24" rx="12"/><rect x="0" y="277" width="78" height="24" rx="12"/><rect x="521" y="198" width="78" height="24" rx="12"/><rect x="122" y="425" width="78" height="24" rx="12"/><rect x="219" y="454" width="78" height="24" rx="12"/><rect x="477" y="432" width="78" height="24" rx="12"/>
+            </g>
+            <g font-size="12" text-anchor="middle" fill="var(--rose)">
+              <text x="139" y="73">ChatGPT</text><text x="292" y="46">Copilot</text><text x="476" y="138">Claude</text><text x="39" y="293">Gemini</text><text x="560" y="214">Perplexity</text><text x="161" y="441">DeepL</text><text x="258" y="470">Notion AI</text><text x="516" y="448">Midjourney</text>
             </g>
           </g>
           <!-- Niemand misst -->
@@ -390,6 +394,7 @@ html.lock{overflow:hidden}
               <rect x="180" y="160" width="20" height="20" rx="4"/><rect x="400" y="180" width="20" height="20" rx="4"/><rect x="180" y="320" width="20" height="20" rx="4"/><rect x="400" y="320" width="20" height="20" rx="4"/>
             </g>
             <g fill="var(--paper)"><circle cx="190" cy="170" r="3"/><circle cx="410" cy="190" r="3"/><circle cx="190" cy="330" r="3"/><circle cx="410" cy="330" r="3"/></g>
+            <g font-size="12" text-anchor="middle" fill="var(--ink2)" stroke="var(--paper)" stroke-width="4" paint-order="stroke"><text x="190" y="198">AI agent</text><text x="410" y="218">AI agent</text><text x="190" y="358">AI agent</text><text x="410" y="358">AI agent</text></g>
           </g>
           <!-- Keiner führt -->
           <g class="g off lead" data-s="3">
@@ -414,28 +419,28 @@ html.lock{overflow:hidden}
     <div class="why">
       <div>
         <p class="label" style="margin-bottom:28px">Why it’s stuck</p>
-        <h2>Your biggest cost is people. <em class="s">Revenue isn’t keeping up.</em></h2>
+        <h2>Your&nbsp;biggest cost is people. <em class="s">Revenue isn’t keeping up.</em></h2>
       </div>
-      <p class="body">AI is changing how much a team can get done. Companies that reshape their workflows for it grow without new positions and cover for those who retire. Those who wait pay every month for yesterday’s structure.</p>
+      <p class="body">AI is changing how much a&nbsp;team can get done. Companies that reshape their workflows for&nbsp;it&nbsp;grow without new positions and cover for&nbsp;those who retire. Those who wait pay every month for&nbsp;yesterday’s structure.</p>
     </div>
     <div class="figs">
-      <div class="fig"><b><span class="cnt" data-to="59">59</span><small>%</small></b><p>of German companies that use AI don’t tap into its potential at all.</p><cite><a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI" target="_blank" rel="noopener">Bitkom 2026</a></cite></div>
+      <div class="fig"><b><span class="cnt" data-to="59">59</span><small>%</small></b><p>of&nbsp;German companies that use AI don’t tap into its potential at&nbsp;all.</p><cite><a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI" target="_blank" rel="noopener">Bitkom 2026</a></cite></div>
       <div class="fig"><b><span class="cnt" data-to="66">66</span><small>%</small></b><p>rate their employees’ AI skills as low.</p><cite><a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI" target="_blank" rel="noopener">Bitkom 2026</a></cite></div>
-      <div class="fig"><b><span class="cnt" data-to="47">47</span><small>vs</small><span class="cnt" data-to="10">10</span><small>%</small></b><p>That’s how many employees use AI when their employer encourages it, compared to when it doesn’t. Even without training or provided tools.</p><cite><a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-Schatten-KI.pdf" target="_blank" rel="noopener">IW 2026, based on Bick et al.</a></cite></div>
+      <div class="fig"><b><span class="cnt" data-to="47">47</span><small>vs</small><span class="cnt" data-to="10">10</span><small>%</small></b><p>That’s how many employees use AI when their employer encourages it, compared to&nbsp;when it&nbsp;doesn’t. Even without training or provided tools.</p><cite><a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-Schatten-KI.pdf" target="_blank" rel="noopener">IW 2026, based on&nbsp;Bick et al.</a></cite></div>
     </div>
-    <p class="closing">The problem isn’t a tool. It’s a team built for a world <em class="s">without AI</em>.</p>
+    <p class="closing">The&nbsp;problem isn’t a&nbsp;tool. It’s a&nbsp;team built for&nbsp;a&nbsp;world <em class="s">without AI</em>.</p>
   </section>
 
   <section class="sec rule" id="rolle">
-    <p class="label" style="margin-bottom:28px">How it works</p>
-    <h2>What <em class="s">changes</em> in your company</h2>
-    <p style="margin-top:28px;font-size:1.2rem;font-weight:300;color:var(--ink2);line-height:1.55;max-width:44em">I <span style="color:var(--ink)">cut your costs and bring in more revenue</span>. I’m with you on fixed days, work closely with management and measure success with a number before and after.</p>
+    <p class="label" style="margin-bottom:28px">How it&nbsp;works</p>
+    <h2>What <em class="s">changes</em> in&nbsp;your&nbsp;company</h2>
+    <p style="margin-top:28px;font-size:1.2rem;font-weight:300;color:var(--ink2);line-height:1.55;max-width:44em">I <span style="color:var(--ink)">cut your&nbsp;costs and bring in&nbsp;more revenue</span>. I’m with&nbsp;you&nbsp;on&nbsp;fixed days, work closely with&nbsp;management and measure success with&nbsp;a&nbsp;number before and after.</p>
     <ol class="tasks">
-      <li class="task"><span class="tn">01</span><h3>Assessment</h3><div class="td"><p>In two weeks: who does what, what it costs, where the leverage is. With numbers, not gut feeling.</p><p class="out"><span>Outcome</span>The blueprint of your AI team: roles, knowledge, data, approvals and target numbers, signed off by management</p><p class="ex"><a class="link" href="blueprint.html">See what a blueprint looks like →</a></p></div></li>
-      <li class="task"><span class="tn">02</span><h3>Redistribute the work</h3><div class="td"><p>For each workflow, decide: what AI takes over, where a human checks, what stays with people. Rebuilt together with the people who do the work today. AI only gets more room once it has earned it: after ten results in a row without correction, and only with management’s sign-off.</p><p class="out"><span>Outcome</span>Clear for every workflow: AI, review, human</p></div></li>
-      <li class="task"><span class="tn">03</span><h3>Reshape roles</h3><div class="td"><p>Who does what from now on, which tasks AI takes over, which positions are not refilled. Open, fair and together with the team.</p><p class="out"><span>Outcome</span>Clear roles and a team that trusts the rebuild</p></div></li>
-      <li class="task"><span class="tn">04</span><h3>Sharpen sales</h3><div class="td"><p>Who do you do what for? Which steps does a customer take until they sign? How much value do you create in euros? Cutting costs alone doesn’t make a company healthy.</p><p class="out"><span>Outcome</span>A clear target group, a clear path to the deal</p></div></li>
-      <li class="task"><span class="tn">05</span><h3>Measure</h3><div class="td"><p>Profit per head before and after, plus a number for every rebuilt workflow. Every month, a short report to management.</p><p class="out"><span>Outcome</span>One number before, one after, every month</p></div></li>
+      <li class="task"><span class="tn">01</span><h3>Assessment</h3><div class="td"><p>In&nbsp;two weeks: who does what, what it&nbsp;costs, where the&nbsp;leverage is. With&nbsp;numbers, not gut feeling.</p><p class="out"><span>Outcome</span>The&nbsp;blueprint of&nbsp;your&nbsp;AI team: roles, knowledge, data, approvals and target numbers, signed off by&nbsp;management</p><p class="ex"><a class="link" href="blueprint.html">See what a&nbsp;blueprint looks like →</a></p></div></li>
+      <li class="task"><span class="tn">02</span><h3>Redistribute the&nbsp;work</h3><div class="td"><p>For&nbsp;each workflow, decide: what AI takes over, where a&nbsp;human checks, what stays with&nbsp;people. Rebuilt together with&nbsp;the&nbsp;people who do the&nbsp;work today. AI only gets more room once it&nbsp;has earned it: after ten results in&nbsp;a&nbsp;row without correction, and only with&nbsp;management’s sign-off.</p><p class="out"><span>Outcome</span>Clear for&nbsp;every workflow: AI, review, human</p></div></li>
+      <li class="task"><span class="tn">03</span><h3>Reshape roles</h3><div class="td"><p>Who does what from&nbsp;now on, which tasks AI takes over, which positions are not refilled. Open, fair and together with&nbsp;the&nbsp;team.</p><p class="out"><span>Outcome</span>Clear roles and a&nbsp;team that trusts the&nbsp;rebuild</p></div></li>
+      <li class="task"><span class="tn">04</span><h3>Sharpen sales</h3><div class="td"><p>Who do you&nbsp;do what for? Which steps does a&nbsp;customer take until they sign? How much value do you&nbsp;create in&nbsp;euros? Cutting costs alone doesn’t make a&nbsp;company healthy.</p><p class="out"><span>Outcome</span>A&nbsp;clear target group, a&nbsp;clear path to&nbsp;the&nbsp;deal</p></div></li>
+      <li class="task"><span class="tn">05</span><h3>Measure</h3><div class="td"><p>Profit per&nbsp;head before and after, plus a&nbsp;number for&nbsp;every rebuilt workflow. Every month, a&nbsp;short report to&nbsp;management.</p><p class="out"><span>Outcome</span>One number before, one after, every month</p></div></li>
     </ol>
   </section>
 </div>
@@ -443,28 +448,28 @@ html.lock{overflow:hidden}
 <!-- Szene 2: Lösung -->
 <section class="scene rule" id="team" data-scene="s" style="--steps:5" aria-label="How a well-led AI team works">
   <div class="mteam wrap">
-    <p class="label">The proof: how Kideon works</p>
+    <p class="label">The&nbsp;proof: how Kideon works</p>
     <ol class="morg">
-      <li class="lv"><div class="dia"><div class="nd ghost">Customers</div><div class="cn both"><span>human to human only</span></div><div class="nd hl"><b>Human</b><small>decides and approves</small></div></div><div class="tx"><span class="n">01</span><h3>A human decides.</h3><p>Agents prepare, humans decide. No agent talks to customers.</p></div></li>
-      <li class="lv"><div class="dia"><div class="nd"><b>Orchestration</b><small>one task, one agent</small></div><div class="cn"></div><div class="ag"><div class="nd sm rev"><b>Sales</b><small>until signed</small></div><div class="nd sm rev"><b>Accounts</b><small>after signing</small></div><div class="nd sm"><b>Delivery</b><small>projects</small></div><div class="nd sm"><b>Content</b><small>copy</small></div><div class="nd sm"><b>Research</b><small>market</small></div><div class="nd sm"><b>Admin</b><small>deadlines</small></div></div><p class="tag">Revenue chain comes first</p></div><div class="tx"><span class="n">02</span><h3>Every task has exactly one role.</h3><p>Orchestration hands each task to exactly one agent, with a role description, rules and memory.</p></div></li>
-      <li class="lv"><div class="dia"><div class="flow"><span class="nd sm"><b>Agent</b></span><i>→</i><span class="nd sm chk"><b>Review</b></span><i>→</i><span class="nd sm hl"><b>Human</b></span></div><p class="tag">Reviews, creates nothing itself</p></div><div class="tx"><span class="n">03</span><h3>Whoever creates doesn’t review.</h3><p>Important drafts go through a separate review role before a human sees them.</p></div></li>
-      <li class="lv"><div class="dia"><div class="flow"><span class="nd sm"><b>Oversight</b><small>promises, deadlines</small></span><i>→</i><span class="nd sm hl"><b>Human</b></span></div><p class="tag">Max. 5 decisions each morning</p></div><div class="tx"><span class="n">04</span><h3>Every morning, five decisions at most.</h3><p>An oversight role bundles what’s open and presents it with a finished draft.</p></div></li>
-      <li class="lv"><div class="dia"><div class="flow"><span class="nd sm ghost"><b>Inbox</b></span><i>→</i><span class="nd sm hl"><b>Gateway</b></span><i>→</i><span class="nd sm"><b>Agents</b></span></div><p class="tag">Sensitive data stays out</p><div class="src"><span>Sales &amp; customers</span><span>Projects &amp; tech</span><span>Rules &amp; memory</span></div><p class="tag mu">Sources of truth · one per fact</p></div><div class="tx"><span class="n">05</span><h3>Every fact has a source.</h3><p>Sensitive data passes through a gateway. Whatever is missing gets asked for, not made up.</p></div></li>
+      <li class="lv"><div class="dia"><div class="nd ghost">Customers</div><div class="cn both"><span>human to&nbsp;human only</span></div><div class="nd hl"><b>Human</b><small>decides and approves</small></div></div><div class="tx"><span class="n">01</span><h3>A&nbsp;human decides.</h3><p>Agents prepare, humans decide. No agent talks to&nbsp;customers.</p></div></li>
+      <li class="lv"><div class="dia"><div class="nd"><b>Orchestration</b><small>one task, one agent</small></div><div class="cn"></div><div class="ag"><div class="nd sm rev"><b>Sales</b><small>until signed</small></div><div class="nd sm rev"><b>Accounts</b><small>after signing</small></div><div class="nd sm"><b>Delivery</b><small>projects</small></div><div class="nd sm"><b>Content</b><small>copy</small></div><div class="nd sm"><b>Research</b><small>market</small></div><div class="nd sm"><b>Admin</b><small>deadlines</small></div></div><p class="tag">Revenue chain comes first</p></div><div class="tx"><span class="n">02</span><h3>Every task has exactly one role.</h3><p>Orchestration hands each task to&nbsp;exactly one agent, with&nbsp;a&nbsp;role description, rules and memory.</p></div></li>
+      <li class="lv"><div class="dia"><div class="flow"><span class="nd sm"><b>Agent</b></span><i>→</i><span class="nd sm chk"><b>Review</b></span><i>→</i><span class="nd sm hl"><b>Human</b></span></div><p class="tag">Reviews, creates nothing itself</p></div><div class="tx"><span class="n">03</span><h3>Whoever creates doesn’t review.</h3><p>Important drafts go through a&nbsp;separate review role before a&nbsp;human sees them.</p></div></li>
+      <li class="lv"><div class="dia"><div class="flow"><span class="nd sm"><b>Oversight</b><small>promises, deadlines</small></span><i>→</i><span class="nd sm hl"><b>Human</b></span></div><p class="tag">Max. 5&nbsp;decisions each morning</p></div><div class="tx"><span class="n">04</span><h3>Every morning, five decisions at&nbsp;most.</h3><p>An&nbsp;oversight role bundles what’s open and presents it&nbsp;with&nbsp;a&nbsp;finished draft.</p></div></li>
+      <li class="lv"><div class="dia"><div class="flow"><span class="nd sm ghost"><b>Inbox</b></span><i>→</i><span class="nd sm hl"><b>Gateway</b></span><i>→</i><span class="nd sm"><b>Agents</b></span></div><p class="tag">Sensitive data stays out</p><div class="src"><span>Sales &amp; customers</span><span>Projects &amp; tech</span><span>Rules &amp; memory</span></div><p class="tag mu">Sources of&nbsp;truth · one per&nbsp;fact</p></div><div class="tx"><span class="n">05</span><h3>Every fact has a&nbsp;source.</h3><p>Sensitive data passes through a&nbsp;gateway. Whatever is missing gets asked for, not made up.</p></div></li>
     </ol>
-    <p class="note">Two founders, eight AI agents. In your first call you’ll see a demo setup live. What it could look like for you: <a class="link" href="blueprint.html">Sample blueprint →</a></p>
+    <p class="note">Two founders, eight AI agents. In&nbsp;your&nbsp;first call you’ll see a&nbsp;demo setup live. What it&nbsp;could look like for&nbsp;you: <a class="link" href="blueprint.html">Sample blueprint →</a></p>
   </div>
   <div class="track">
     <div class="stage wrap">
       <div>
-        <p class="label" style="margin-bottom:28px">The proof: how Kideon works</p>
+        <p class="label" style="margin-bottom:28px">The&nbsp;proof: how Kideon works</p>
         <ol class="steps">
-          <li data-i="0"><span class="n">01</span><h3>A human decides.</h3><p>Agents prepare, humans decide. No agent talks to customers.</p></li>
-          <li data-i="1"><span class="n">02</span><h3>Every task has exactly one role.</h3><p>Orchestration hands each task to exactly one agent, with a role description, rules and memory.</p></li>
-          <li data-i="2"><span class="n">03</span><h3>Whoever creates doesn’t review.</h3><p>Important drafts go through a separate review role before a human sees them.</p></li>
-          <li data-i="3"><span class="n">04</span><h3>Every morning, five decisions at most.</h3><p>An oversight role bundles what’s open and presents it with a finished draft.</p></li>
-          <li data-i="4"><span class="n">05</span><h3>Every fact has a source.</h3><p>Sensitive data passes through a gateway. Whatever is missing gets asked for, not made up.</p></li>
+          <li data-i="0"><span class="n">01</span><h3>A&nbsp;human decides.</h3><p>Agents prepare, humans decide. No agent talks to&nbsp;customers.</p></li>
+          <li data-i="1"><span class="n">02</span><h3>Every task has exactly one role.</h3><p>Orchestration hands each task to&nbsp;exactly one agent, with&nbsp;a&nbsp;role description, rules and memory.</p></li>
+          <li data-i="2"><span class="n">03</span><h3>Whoever creates doesn’t review.</h3><p>Important drafts go through a&nbsp;separate review role before a&nbsp;human sees them.</p></li>
+          <li data-i="3"><span class="n">04</span><h3>Every morning, five decisions at&nbsp;most.</h3><p>An&nbsp;oversight role bundles what’s open and presents it&nbsp;with&nbsp;a&nbsp;finished draft.</p></li>
+          <li data-i="4"><span class="n">05</span><h3>Every fact has a&nbsp;source.</h3><p>Sensitive data passes through a&nbsp;gateway. Whatever is missing gets asked for, not made up.</p></li>
         </ol>
-        <p class="note" style="margin-top:36px">Two founders, eight AI agents. In your first call you’ll see a demo setup live. What it could look like for you: <a class="link" href="blueprint.html">Sample blueprint →</a></p>
+        <p class="note" style="margin-top:36px">Two founders, eight AI agents. In&nbsp;your&nbsp;first call you’ll see a&nbsp;demo setup live. What it&nbsp;could look like for&nbsp;you: <a class="link" href="blueprint.html">Sample blueprint →</a></p>
       </div>
       <div class="vizbox">
         <svg class="viz" id="vizS" viewBox="0 0 640 600" role="img" aria-label="Org chart of a well-led AI team: customers only talk to the human. The human steers the orchestration, which assigns tasks to six agents. A review role checks drafts, an oversight role presents decisions each morning. Inbox with a data gateway and sources of truth.">
@@ -537,10 +542,10 @@ html.lock{overflow:hidden}
 
   <section class="sec rule" id="formate">
     <p class="label" style="margin-bottom:28px">Working together</p>
-    <h2>How we <em class="s">start</em></h2>
+    <h2>How we&nbsp;<em class="s">start</em></h2>
     <div class="formats">
-      <div class="format"><span class="who">If you want to rebuild</span><h3>Rebuild</h3><p>First a two-week assessment at a fixed price. Then three months of rebuilding on fixed days: workflows, team, sales. Your people learn along the way.</p><p>After that the support tapers off until your team carries it alone. You pay a fixed monthly fee, no timesheets.</p><span class="size">2-week assessment · then 1–2 fixed days per week, starting with three months</span></div>
-      <div class="format"><span class="who">If you’re small and everything lands on your desk</span><h3>Your AI team</h3><p>In two weeks the blueprint is ready, in four to six weeks your AI team: a team lead, fixed roles, a shared memory and a fixed weekly rhythm. Built with the tools you already have.</p><p>After that I keep running it with you. Every Friday the team takes stock and proposes improvements; you approve what gets adopted. Every month you see how much time you get back.</p><p><a class="link" href="blueprint.html">See what a blueprint looks like →</a></p><span class="size">2-week blueprint · 4–6 weeks to build · then monthly support</span></div>
+      <div class="format"><span class="who">If you&nbsp;want to&nbsp;rebuild</span><h3>Rebuild</h3><p>First a&nbsp;two-week assessment at&nbsp;a&nbsp;fixed price. Then three months of&nbsp;rebuilding on&nbsp;fixed days: workflows, team, sales. Your&nbsp;people learn along the&nbsp;way.</p><p>After that the&nbsp;support tapers off until your&nbsp;team carries it&nbsp;alone. You&nbsp;pay a&nbsp;fixed monthly fee, no timesheets.</p><span class="size">2-week assessment · then 1–2&nbsp;fixed days per&nbsp;week, starting with&nbsp;three months</span></div>
+      <div class="format"><span class="who">If you’re small and everything lands on&nbsp;your&nbsp;desk</span><h3>Your&nbsp;AI team</h3><p>In&nbsp;two weeks the&nbsp;blueprint is ready, in&nbsp;four to&nbsp;six weeks your&nbsp;AI team: a&nbsp;team lead, fixed roles, a&nbsp;shared memory and a&nbsp;fixed weekly rhythm. Built with&nbsp;the&nbsp;tools you&nbsp;already have.</p><p>After that I keep running it&nbsp;with&nbsp;you. Every Friday the&nbsp;team takes stock and proposes improvements; you&nbsp;approve what gets adopted. Every month you&nbsp;see how much time you&nbsp;get back.</p><p><a class="link" href="blueprint.html">See what a&nbsp;blueprint looks like →</a></p><span class="size">2-week blueprint · 4–6&nbsp;weeks to&nbsp;build · then monthly support</span></div>
     </div>
   </section>
 
@@ -548,15 +553,15 @@ html.lock{overflow:hidden}
     <div class="about">
       <div>
         <p class="label" style="margin-bottom:28px">About me</p>
-        <h2 style="font-size:clamp(2rem,4vw,3.4rem)"><em class="s">Entrepreneur</em>, not just a consultant.</h2>
+        <h2 style="font-size:clamp(2rem,4vw,3.4rem)"><em class="s">Entrepreneur</em>, not just a&nbsp;consultant.</h2>
         <div class="ph2"><picture><source type="image/webp" srcset="../assets/img/justus-weweler-laechelnd-600.webp 600w, ../assets/img/justus-weweler-laechelnd.webp 1000w" sizes="380px"><img src="../assets/img/justus-weweler-laechelnd-600.jpg" srcset="../assets/img/justus-weweler-laechelnd-600.jpg 600w, ../assets/img/justus-weweler-laechelnd.jpg 1000w" sizes="380px" width="600" height="750" alt="Justus Weweler, smiling" loading="lazy"></picture></div>
       </div>
       <div>
         <ul class="gains">
-          <li><p class="g1">Costs down, revenue up.</p><p class="g2">I come from sales. Cutting costs alone doesn’t make a company healthy, so I look just as hard at revenue.</p></li>
-          <li><p class="g1">Someone who knows your pressure.</p><p class="g2">Founded five companies, grew the last one to 120 employees and sold it in 2024. I know what restructuring a running business looks like from the top.</p></li>
-          <li><p class="g1">A rebuild your team trusts.</p><p class="g2">In my last company I led difficult restructurings myself. I was the person the team trusted most. Without trust, nobody uses the new workflows.</p></li>
-          <li><p class="g1">Proven, not read about.</p><p class="g2">At <a href="https://kideon.de" target="_blank" rel="noopener">Kideon</a> we are two people working with eight AI agents. Two people with the output of a whole team, every day.</p></li>
+          <li><p class="g1">Costs down, revenue up.</p><p class="g2">I come from&nbsp;sales. Cutting costs alone doesn’t make a&nbsp;company healthy, so I look just as hard at&nbsp;revenue.</p></li>
+          <li><p class="g1">Someone who knows your&nbsp;pressure.</p><p class="g2">Founded five companies, grew the&nbsp;last one to&nbsp;120&nbsp;employees and sold it&nbsp;in&nbsp;2024. I know what restructuring a&nbsp;running business looks like from&nbsp;the&nbsp;top.</p></li>
+          <li><p class="g1">A&nbsp;rebuild your&nbsp;team trusts.</p><p class="g2">In&nbsp;my last company I led difficult restructurings myself. I was the&nbsp;person the&nbsp;team trusted most. Without trust, nobody uses the&nbsp;new workflows.</p></li>
+          <li><p class="g1">Proven, not read about.</p><p class="g2">At&nbsp;<a href="https://kideon.de" target="_blank" rel="noopener">Kideon</a> we&nbsp;are two people working with&nbsp;eight AI agents. Two people with&nbsp;the&nbsp;output of&nbsp;a&nbsp;whole team, every day.</p></li>
         </ul>
       </div>
     </div>
@@ -566,30 +571,30 @@ html.lock{overflow:hidden}
     <p class="label" style="margin-bottom:28px">Questions</p>
     <h2>What managing directors <em class="s">ask</em></h2>
     <div class="faq">
-      <details><summary>Does this mean we let people go?</summary><p>Rarely. Usually it’s enough not to refill positions and to grow without new hires. If it does come to that, we decide together, with numbers, and openly with the team.</p></details>
-      <details><summary>What if the good people leave?</summary><p>Whoever stays gets more leverage and less busywork. That tends to make good people glad rather than nervous. That’s why they help build the new workflow.</p></details>
-      <details><summary>Isn’t this a job for the boss?</summary><p>Yes, the responsibility stays with you. What you save is the time to work your way through every department yourself.</p></details>
-      <details><summary>Why not an AI agency?</summary><p>An agency delivers tools. You get a rebuild of your company, costs and revenue, on fixed days inside your team. If bigger systems are needed, we bring in the right partner.</p></details>
-      <details><summary>Our people are afraid of automating themselves out of a job.</summary><p>For every workflow we openly define what stays with people. Whoever does the work today helps build the new workflow.</p></details>
-      <details><summary>What does it cost?</summary><p>The assessment has a fixed price. After that there’s a fixed monthly fee instead of timesheets. In our first call we work out together what pays off for you.</p></details>
-      <details><summary>Do we need a full-time hire for this?</summary><p>Not right away. The role is covered on fixed days, and whoever is meant to take over internally learns along from day one.</p></details>
-      <details><summary>Will we become dependent on you?</summary><p>No. Your people learn along the way, and everything that gets built keeps running on the days without support.</p></details>
-      <details><summary>Is this a course?</summary><p>No. The work happens in your team on fixed days, on your workflows, with a number before and after.</p></details>
-      <details><summary>Which tools?</summary><p>The ones you already pay for. Often an AI workspace like ChatGPT or Copilot and a knowledge base like Notion are enough. A switch only if it pays off.</p></details>
-      <details><summary>What about data protection?</summary><p>Rules come before the first rebuild, not after. Aligned with your IT and your data protection officer.</p></details>
+      <details><summary>Does this mean we&nbsp;let people go?</summary><p>Rarely. Usually it’s enough not to&nbsp;refill positions and to&nbsp;grow without new hires. If it&nbsp;does come to&nbsp;that, we&nbsp;decide together, with&nbsp;numbers, and openly with&nbsp;the&nbsp;team.</p></details>
+      <details><summary>What if the&nbsp;good people leave?</summary><p>Whoever stays gets more leverage and less busywork. That tends to&nbsp;make good people glad rather than nervous. That’s why they help build the&nbsp;new workflow.</p></details>
+      <details><summary>Isn’t this a&nbsp;job for&nbsp;the&nbsp;boss?</summary><p>Yes, the&nbsp;responsibility stays with&nbsp;you. What you&nbsp;save is the&nbsp;time to&nbsp;work your&nbsp;way through every department yourself.</p></details>
+      <details><summary>Why not an&nbsp;AI agency?</summary><p>An&nbsp;agency delivers tools. You&nbsp;get a&nbsp;rebuild of&nbsp;your&nbsp;company, costs and revenue, on&nbsp;fixed days inside your&nbsp;team. If bigger systems are needed, we&nbsp;bring in&nbsp;the&nbsp;right partner.</p></details>
+      <details><summary>Our&nbsp;people are afraid of&nbsp;automating themselves out of&nbsp;a&nbsp;job.</summary><p>For&nbsp;every workflow we&nbsp;openly define what stays with&nbsp;people. Whoever does the&nbsp;work today helps build the&nbsp;new workflow.</p></details>
+      <details><summary>What does it&nbsp;cost?</summary><p>The&nbsp;assessment has a&nbsp;fixed price. After that there’s a&nbsp;fixed monthly fee instead of&nbsp;timesheets. In&nbsp;our&nbsp;first call we&nbsp;work out together what pays off for&nbsp;you.</p></details>
+      <details><summary>Do we&nbsp;need a&nbsp;full-time hire for&nbsp;this?</summary><p>Not right away. The&nbsp;role is covered on&nbsp;fixed days, and whoever is meant to&nbsp;take over internally learns along from&nbsp;day one.</p></details>
+      <details><summary>Will we&nbsp;become dependent on&nbsp;you?</summary><p>No. Your&nbsp;people learn along the&nbsp;way, and everything that gets built keeps running on&nbsp;the&nbsp;days without support.</p></details>
+      <details><summary>Is this a&nbsp;course?</summary><p>No. The&nbsp;work happens in&nbsp;your&nbsp;team on&nbsp;fixed days, on&nbsp;your&nbsp;workflows, with&nbsp;a&nbsp;number before and after.</p></details>
+      <details><summary>Which tools?</summary><p>The&nbsp;ones you&nbsp;already pay for. Often an&nbsp;AI workspace like ChatGPT or Copilot and a&nbsp;knowledge base like Notion are enough. A&nbsp;switch only if it&nbsp;pays off.</p></details>
+      <details><summary>What about data protection?</summary><p>Rules come before the&nbsp;first rebuild, not after. Aligned with&nbsp;your&nbsp;IT&nbsp;and your&nbsp;data protection officer.</p></details>
     </div>
   </section>
 </div>
 
 <section class="final" id="termin">
   <div class="wrap">
-    <p class="label" style="margin-bottom:28px">Book a call</p>
+    <p class="label" style="margin-bottom:28px">Book a&nbsp;call</p>
     <h2>30 minutes on your company, your team and your numbers. You leave with a clear <em class="s">next step</em>.</h2>
     
-    <div class="actions"><a class="btn" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Pick a time <span class="arr" aria-hidden="true">→</span></a></div>
+    <div class="actions"><a class="btn" href="https://calendar.app.google/aNSzQGWuxgk5R4H2A" target="_blank" rel="noopener" data-book>Pick a&nbsp;time <span class="arr" aria-hidden="true">→</span></a></div>
     <p class="mail">Or directly: justus@weweler.co</p>
     <div class="refer">
-      <p>Know a company whose costs are growing faster than its profit? Just pass this page on.</p>
+      <p>Know a&nbsp;company whose costs are growing faster than its profit? Just pass this page on.</p>
       <button type="button" id="copyLink" class="link-btn" data-url="https://weweler.co/en/">Copy link</button>
       <span class="refer-url" id="referUrl">weweler.co/en</span>
     </div>
@@ -728,7 +733,7 @@ html.lock{overflow:hidden}
 })();
 </script>
 <dialog class="book" id="book" aria-label="Pick a time">
-  <header><p><b>Free intro call</b><span> · 30 minutes by video</span></p><button class="x" type="button" data-close>Close <span aria-hidden="true">×</span></button></header>
+  <header><p><b>Free intro call</b><span> · 30&nbsp;minutes by&nbsp;video</span></p><button class="x" type="button" data-close>Close <span aria-hidden="true">×</span></button></header>
   <div class="frame"><p>Loading calendar …</p></div>
   <footer>Booking runs via Google Calendar. Prefer email? <a href="mailto:justus@weweler.co">justus@weweler.co</a></footer>
 </dialog>
